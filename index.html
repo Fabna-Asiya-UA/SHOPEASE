@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Ecommerce Website</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white text-gray-800">
+    <div id="navbar"></div>
+
+    <section class="hero bg-gray-50 py-16">
+        <div class="container mx-auto flex flex-col items-center gap-12 px-4 md:flex-row">
+            <div class="hero-text flex-1">
+                <p class="hero-subtitle mb-4 font-semibold text-blue-600"> Welcome to ShopEase</p>
+
+                <h1 class="mb-6 text-4xl font-bold leading-tight md:text-5xl">  Discover Your 
+                    <span class="text-blue-600"> Perfect Style </span>
+                </h1>
+
+                <p class="mb-8 max-w-lg text-gray-600">Explore amazing products at great prices. Find everything you need in one place. </p>
+
+                <a href="products.html" class="primary-btn inline-block rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white transition hover:bg-blue-700">
+                    Shop Now
+                </a>
+
+            </div>
+
+
+            <div class="hero-image flex-1">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800" alt="Shopping store"  class="h-[300px] w-full rounded-xl object-cover shadow-lg md:h-[400px]" >
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="section container mx-auto px-4 py-16">
+        <div class="section-heading mb-10 text-center">
+            <h2 class="mb-2 text-3xl font-bold">   Shop by Category  </h2>
+            <p class="text-gray-500"> Explore our popular product categories. </p>
+        </div>
+
+
+        <div id="categoryContainer"  class="category-grid grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <p>Loading categories...</p>
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products Section -->
+    <section class="section container mx-auto px-4 py-16">
+        <div class="section-heading mb-10 text-center">
+            <h2 class="mb-2 text-3xl font-bold"> Featured Products</h2>
+            <p class="text-gray-500"> Check out some of our popular products. </p>
+        </div>
+
+
+        <div id="featuredProducts"class="product-grid grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <p>Loading products...</p>
+        </div>
+
+
+        <div class="view-all mt-10 text-center">
+            <a href="products.html" class="primary-btn inline-block rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white transition hover:bg-blue-700">
+                View All Products
+            </a>
+
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="js/app.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/home.js"></script>
+
+    <script type="module" src="js/components.js"></script>
+
+</body>
+</html>

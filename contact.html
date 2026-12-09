@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ShopEase</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <!-- Contact Section -->
+    <section class="container mx-auto px-4 py-16">
+        <div class="mx-auto max-w-2xl">
+            <h1 class="mb-4 text-center text-3xl font-bold">Contact Us</h1>
+
+            <p class="mb-10 text-center text-gray-500">Have a question? We'd love to hear from you.</p>
+
+
+            <!-- Contact Form -->
+            <form id="contactForm"class="space-y-6 rounded-xl border border-gray-200 p-6 shadow-sm md:p-10">
+                <div>
+                    <label for="name"class="mb-2 block font-semibold"> Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-600">
+                    <p id="nameError"class="mt-1 text-sm text-red-500"></p>
+                </div>
+
+                <div>
+                    <label for="email"class="mb-2 block font-semibold"> Email Address </label>
+                    <input  type="email" id="email" placeholder="Enter your email" class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-600" >
+                    <p id="emailError" class="mt-1 text-sm text-red-500"></p>
+                </div>
+
+                <div>
+                    <label for="subject" class="mb-2 block font-semibold">Subject</label>
+                    <input type="text"  id="subject"  placeholder="Enter subject" class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-600">
+                    <p id="subjectError"  class="mt-1 text-sm text-red-500"> </p>
+                </div>
+
+                <div>
+                    <label for="message" class="mb-2 block font-semibold"> Message </label>
+                    <textarea  id="message" rows="5" placeholder="Write your message here..." class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-600"> </textarea>
+                    <p id="messageError" class="mt-1 text-sm text-red-500"></p>
+                </div>
+
+                <button type="submit" class="w-full rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"> Send Message </button>
+                <p id="successMessage" class="text-center font-semibold text-green-600"></p>
+
+            </form>
+        </div>
+    </section>
+
+
+    <div id="footer"></div>
+
+    <script src="js/app.js"></script>
+    <script src="js/contact.js"></script>
+
+  
+    <script type="module" src="js/components.js"></script>
+
+</body>
+</html>

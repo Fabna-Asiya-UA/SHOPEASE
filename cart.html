@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ShopEase</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+
+    <!-- Cart Section -->
+    <section class="container mx-auto min-h-[500px] px-4 py-16">
+        <h1 class="mb-10 text-center text-3xl font-bold"> Shopping Cart </h1>
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-3">
+
+            <!-- Cart Products -->
+            <div id="cartItems" class="space-y-5 lg:col-span-2">
+                <p class="text-center text-gray-500">Loading cart... </p>
+            </div>
+
+
+            <!-- Order Summary -->
+            <div class="h-fit rounded-xl border border-gray-200 p-6 shadow-sm">
+                <h2 class="mb-6 text-xl font-bold"> Order Summary </h2>
+
+                <div class="mb-4 flex justify-between">
+                    <span class="text-gray-500"> Subtotal</span>
+                    <span id="cartSubtotal" class="font-semibold"> $0.00</span>
+                </div>
+
+                <div class="mb-4 flex justify-between">
+                    <span class="text-gray-500"> Shipping </span>
+                    <span class="font-semibold"> Free </span>
+                </div>
+
+                <hr class="my-5">
+                <div class="mb-6 flex justify-between text-lg font-bold">
+                    <span>Total</span>
+                    <span id="cartTotal" class="text-blue-600"> $0.00 </span>
+                </div>
+
+                <button id="checkoutButton" class="w-full rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700">
+                    Proceed to Checkout
+                </button>
+
+                <a href="products.html" class="mt-4 block text-center font-semibold text-blue-600 hover:underline">Continue Shopping </a>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="footer"></div>
+
+
+    <script src="js/app.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/cart.js"></script>
+    <script type="module" src="js/components.js"></script>
+
+</body>
+</html>
