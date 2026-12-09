@@ -139,12 +139,12 @@ body {
     .menu-btn {
         display: block;
     }
+ 
 
     .nav-links {
-        display: none !important;
-
+        display: none;
         position: absolute;
-        top: 75px;
+        top: 65px;
         left: 0;
         width: 100%;
 
@@ -156,13 +156,12 @@ body {
         flex-direction: column;
         align-items: flex-start;
         gap: 18px;
-
-        z-index: 50;
     }
 
     .nav-links.active {
-        display: flex !important;
+        display: flex;
     }
+
 }
 
 /* toggle theme  */
